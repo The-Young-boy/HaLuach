@@ -1,14 +1,31 @@
-HaLuach - Source-Available License
+HaLuach
 Copyright (c) 2026 The-Young-boy. All rights reserved.
 
-This source code is published for viewing and reference only.
+No license is granted. No rights of any kind are given to any person or
+entity in this software, in source or binary form.
 
-No permission is granted to any person or entity to use, run, execute,
-copy, modify, merge, publish, distribute, sublicense, or sell this
-software or any part of it, in source or binary form, for any purpose.
+You may NOT use, run, execute, install, copy, reproduce, store, modify,
+adapt, translate, create derivative works from, reverse engineer,
+decompile, disassemble, publish, distribute, sublicense, sell, or
+otherwise exploit this software or any part of it, for any purpose,
+including personal, internal, educational, research, or commercial use.
 
-Reading the source code in this repository is permitted. Any other use
-requires prior written permission from the copyright holder.
+This source code is visible only because the repository is hosted
+publicly. Its visibility grants no license and no right, and does not
+place the work in the public domain. All rights are reserved by the
+copyright holder under applicable copyright law.
+
+Contributions.
+By submitting any contribution to this repository (including but not
+limited to a pull request, patch, issue attachment, or code suggestion),
+you irrevocably assign to the copyright holder all intellectual property
+rights in that contribution, worldwide, and your contribution
+immediately becomes subject to every term of this license, with no
+rights granted back to you. If you do not accept these terms, do not
+submit a contribution.
+
+Any use not expressly permitted by a separate written agreement signed
+by the copyright holder is prohibited.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
 OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
